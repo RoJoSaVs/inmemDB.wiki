@@ -1,4 +1,5 @@
 Descripción de las estructuras de datos desarolladas:
+
 •Arboles AA:
 Los árboles AA son una modificación de los arboles rojo-negro, que, a diferencia de estos últimos, solo pueden agregar nodos rojos como un hijo derecho. Estos arboles intentan mantener su altura tan baja como sea posible automáticamente. Para este proceso, utilizan la torsión, que es una rotación derecha que se realiza cunado una inserción o un borrado genera un enlace rojo izquierdo, y la división, que es una rotación izquierda que ocurre cuando una inserción o borrado crea dos nuevos enlaces negros
 
