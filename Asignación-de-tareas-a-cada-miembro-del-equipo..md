@@ -5,6 +5,7 @@ Joshua:
 Allan:
 •Implementación de estructuras de datos
 •Relación de las estructuras de datos con la lógica del programa y con la GUI
+•Documentación
 
 Ronny:
 •Implementación de estructuras de datos
