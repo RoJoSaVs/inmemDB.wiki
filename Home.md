@@ -2,7 +2,7 @@
 
 •	Allan - Desarrollador - IgnacioCarazo
 
-•	Ronny  - Desarrollador – cubero2112
+•	Ronny  - Desarrollador – RoJoSaVs
 
 •	Tomás Segura - Desarrollador – Kayd-J
 
