@@ -1,0 +1,27 @@
+**1. Lista de features e historias de usuario identificados de la especificación**
+
+**1.1 Historias de Usuario**
+
+1. Yo como usuario quiero poder ver el tiempo que tardó cada operación.
+2. Yo como usuario quiero poder borrar un índice.
+3. Yo como usuario quiero poder crear índices.
+4. Yo como usuario quiero poder borrar datos de un esquema.
+5. Yo como usuario quiero poder especificar si voy a usar índices o no.
+5. Yo como usuario quiero poder buscar un dato en un esquema
+6. Yo como usuario quiero que que al insertar un dato se tenga en cuenta largo y tipo.
+7. Yo como usuario quiero poder borrar un esquema.
+8. Yo como usuario quiero que al crear una estructura tipo "join" esta se una a las creadas anteriormente.
+9. Yo como usuario quiero que al crear un nuevo esquema, se reciba una notificación por parte del servidor. 
+10. Yo como usuario quiero tener un archivo con la configuración del server. 
+11. Yo como usuario quiero poder especificar que tipo estructura de datos que estará contenida, en la base de datos.
+
+
+**2. Distribución de historias de usuario por criticidad y secuencia**
+
+**2.1. Historias de usuario por Criticidad.**
+
+**2.2. Plan de iteraciones en forma de desarrollo incremental**
+
+**2.3 Descomposición de cada user story en tareas**
+
+**2.4. Asignación de tareas a cada miembro del equipo**
