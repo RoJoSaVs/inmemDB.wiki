@@ -4,7 +4,7 @@
 
 •	Ronny Santamaría Vargas - Desarrollador – RoJoSaVs
 
-•	Tomás Segura - Desarrollador – toms99
+•	Tomás Segura Monge- Desarrollador – toms99
 
 •	Joshua Guzmán Quesada - Desarrollador –joshual777
 
