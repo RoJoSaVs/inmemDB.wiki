@@ -1,1 +1,0 @@
-![](https://github.com/RoJoSaVs/inmemDB/blob/master/InmemDB.png)
