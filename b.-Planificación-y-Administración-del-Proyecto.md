@@ -20,6 +20,8 @@
 
 **2.1. Historias de usuario por Criticidad.**
 
+![InmemDB](https://user-images.githubusercontent.com/18080793/57745689-5fb8f780-768b-11e9-8508-9e017ca35646.gif)
+
 **2.2. Plan de iteraciones en forma de desarrollo incremental**
 
 **2.3 Descomposición de cada user story en tareas**
