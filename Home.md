@@ -1,6 +1,6 @@
 .Equipo:
 
-•	Allan - Desarrollador - Calquito
+•	Allan Calderón Quirós - Desarrollador - Calquito
 
 •	Ronny  - Desarrollador – RoJoSaVs
 
