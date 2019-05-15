@@ -1,10 +1,10 @@
 .Equipo:
 
-•	Allan - Desarrollador - IgnacioCarazo
+•	Allan - Desarrollador - Calquito
 
 •	Ronny  - Desarrollador – RoJoSaVs
 
-•	Tomás Segura - Desarrollador – Kayd-J
+•	Tomás Segura - Desarrollador – toms99
 
 •	Joshua Guzmán Quesada - Desarrollador –joshual777
 
