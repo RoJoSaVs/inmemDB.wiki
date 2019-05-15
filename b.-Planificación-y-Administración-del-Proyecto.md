@@ -27,22 +27,25 @@
 **2.3 Descomposición de cada user story en tareas**
 
 **Servidor**
-   Recibir el usuario y la petición de creación 
 
-   Mostrar los esquemas creados
+   	Recibir el usuario y la petición de creación 
 
-   Enviar columnas
+   	Mostrar los esquemas creados
 
-   Enviar filas
+   	Enviar columnas
 
-   Actualizar esquemas creados
+   	Enviar filas
 
-   Funcionabilidades de esquemas
+   	Actualizar esquemas creados
 
-   Enviar JSON
+   	Funcionabilidades de esquemas
+
+   	Enviar JSON
+
 
 
 **Cliente**
+
         Crear Esquema
 
 	Agregar columnas a esquema
