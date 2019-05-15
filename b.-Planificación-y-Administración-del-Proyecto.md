@@ -26,26 +26,39 @@
 
 **2.3 Descomposición de cada user story en tareas**
 
-Servidor
+**Servidor**
    Recibir el usuario y la petición de creación 
+
    Mostrar los esquemas creados
+
    Enviar columnas
+
    Enviar filas
+
    Actualizar esquemas creados
+
    Funcionabilidades de esquemas
+
    Enviar JSON
 
-Cliente
-   Cliente
 
-         Crear Esquema
+**Cliente**
+        Crear Esquema
+
 	Agregar columnas a esquema
+
 	Asignar tipos de variables a los esquemas creados
+
 	Crear las filas que guste
+
 	Eliminar esquemas
+
 	Consultar esquemas
+
 	Enlazar esquemas mediantes el “join”
+
 	Buscar algún elemento deseado en columna mediante índice
+
 
 
 **2.4. Asignación de tareas a cada miembro del equipo**
