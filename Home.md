@@ -2,7 +2,7 @@
 
 •	Allan Calderón Quirós - Desarrollador - Calquito
 
-•	Ronny  - Desarrollador – RoJoSaVs
+•	Ronny Santamaría Vargas - Desarrollador – RoJoSaVs
 
 •	Tomás Segura - Desarrollador – toms99
 
