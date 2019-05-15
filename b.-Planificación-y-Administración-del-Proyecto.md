@@ -27,3 +27,4 @@
 **2.3 Descomposición de cada user story en tareas**
 
 **2.4. Asignación de tareas a cada miembro del equipo**
+![FECHAS](https://user-images.githubusercontent.com/18080793/57745784-b292af00-768b-11e9-8980-f3f7677160f1.gif)
