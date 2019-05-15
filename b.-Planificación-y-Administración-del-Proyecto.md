@@ -24,6 +24,8 @@
 
 **2.2. Plan de iteraciones en forma de desarrollo incremental**
 
+![critic](https://user-images.githubusercontent.com/18080793/57746360-1cac5380-768e-11e9-9c13-fef85ee9c431.gif)
+
 **2.3 Descomposición de cada user story en tareas**
 
 **Servidor**
